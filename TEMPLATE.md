@@ -1,10 +1,10 @@
-# Auto Ontology v1 Semantic Layer for AI Agents — Railway template spec
+# Auto Ontology Semantic Layer for AI Agents — Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Auto Ontology v1 Semantic Layer for AI Agents** (`v1` = major of the pinned release `1.1.0`; no "NVIDIA" in the name: community template) |
+| Name | **Auto Ontology Semantic Layer for AI Agents** (`v1` = major of the pinned release `1.1.0`; no "NVIDIA" in the name: community template) |
 | Description | Semantic layer and NL-to-SQL for AI agents: MCP server, API and web UI. (71 chars) |
 | Category | AI/ML |
 | Tags | auto-ontology, semantic-layer, text-to-sql, nl-to-sql, mcp, ai-agents, ontology, pgvector |
